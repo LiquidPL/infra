@@ -1,6 +1,6 @@
 image:
   repository: deluan/navidrome
-  tag: 0.64.2
+  tag: 0.65.0
 
 controller:
   annotations:
