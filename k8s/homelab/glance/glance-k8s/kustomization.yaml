@@ -15,4 +15,4 @@ labels:
       app.kubernetes.io/version: v0.4.0
 images:
   - name: ghcr.io/lukasdietrich/glance-k8s/glance-k8s
-    newTag: v0.5.9@sha256:354aaf3a6d82cbd7f0e1288d67eac64a24382424f474424aae74b953afaba16b
+    newTag: v0.5.11@sha256:b34dc50c670136dc8806fe1e9e711f8257defa8351140e5f970828aefd28f38c
